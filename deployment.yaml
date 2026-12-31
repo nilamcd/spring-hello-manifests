@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: nilamcdl/spring-hello:build-3
+          image: nilamcdl/spring-hello:build-4
           ports:
             - containerPort: 5000
           readinessProbe:
