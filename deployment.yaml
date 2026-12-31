@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: YOUR_DOCKERHUB_USER/spring-hello:initial
+          image: nilamcdl/spring-hello:build-3
           ports:
             - containerPort: 5000
           readinessProbe:
